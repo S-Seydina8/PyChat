@@ -56,7 +56,12 @@ if __name__ == "__main__":
                     else:
                         # mando in broadcast il messaggio ricevuto
                         continue
+                    
             except:
-                ...
+                pass 
+            
             finally:
-                ...
+                # pulizia del thread
+                # chiusura della connessione
+                conn.close()
+                # dico ad altri <utente> si e' scollegato
