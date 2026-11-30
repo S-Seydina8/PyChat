@@ -35,6 +35,27 @@ if __name__ == "__main__":
                     
                     if messaggio.lower() == "exit":
                         break
+                    
+                    if messaggio.lower() == "/list":
+                        # deve rispondere solo a chi l'ha chiesto mandando la lista degli utenti connessi
+                        # 1. recupero chi ha chiesto /list
+                        # 2. creo la lista di utenti
+                        # 3. rispondo con la lista di utenti
+                        continue
+                    
+                    if messaggio.lower() == "/help":
+                        # rispondo con la lista dei commandi
+                        continue
+                    
+                    if messaggio.startswith("/w "):
+                        #ricevo il messaggio --> /w <destinatario> <messaggio>
+                        # splitting del messaggio --> ["/w", "<destinatario>", "<messaggio>""]
+                        # se la lista h ameno di 3 elementi --> ERRORE
+                        continue
+                    
+                    else:
+                        # mando in broadcast il messaggio ricevuto
+                        continue
             except:
                 ...
             finally:
